@@ -1,0 +1,49 @@
+{"timestamp":"2026-04-09T13:58:05.372073Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-04-09T13:58:05.374310Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-04-09T13:58:05.413341Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"UserWarning","filename":"/opt/airflow/dags/dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-09T13:58:05.437347Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.437774Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.438144Z","level":"info","event":"Current task name:load_data","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.438621Z","level":"info","event":"Dag name:fdm_bench_exercise_customer_analysis","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.611277Z","level":"info","event":"<class 'pandas.core.frame.DataFrame'>","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.615725Z","level":"info","event":"RangeIndex: 1400 entries, 0 to 1399","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.616134Z","level":"info","event":"Data columns (total 9 columns):","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.616414Z","level":"info","event":" #   Column               Non-Null Count  Dtype","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.616642Z","level":"info","event":"---  ------               --------------  -----","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.616861Z","level":"info","event":" 0   CustCode             1400 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.617106Z","level":"info","event":" 1   FullName             1400 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.617376Z","level":"info","event":" 2   Region               1400 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.617623Z","level":"info","event":" 3   JoinDate             1400 non-null   datetime64[ns]","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.617843Z","level":"info","event":" 4   Month                1400 non-null   int32","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.618119Z","level":"info","event":" 5   Year                 1400 non-null   int32","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.618429Z","level":"info","event":" 6   Day                  1400 non-null   int32","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.618689Z","level":"info","event":" 7   CustomerTenureDay    1400 non-null   int64","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.618919Z","level":"info","event":" 8   CustomerTenureMonth  1400 non-null   int64","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.619154Z","level":"info","event":"dtypes: datetime64[ns](1), int32(3), int64(2), object(3)","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.619358Z","level":"info","event":"memory usage: 82.2+ KB","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.619591Z","level":"info","event":"None","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.619907Z","level":"info","event":"<class 'pandas.core.frame.DataFrame'>","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.620133Z","level":"info","event":"RangeIndex: 1500 entries, 0 to 1499","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.620377Z","level":"info","event":"Data columns (total 10 columns):","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.620580Z","level":"info","event":" #   Column        Non-Null Count  Dtype","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.620781Z","level":"info","event":"---  ------        --------------  -----","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.621014Z","level":"info","event":" 0   PurchaseID    1500 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.621221Z","level":"info","event":" 1   CustomerRef   1500 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.621655Z","level":"info","event":" 2   Product       1500 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.622029Z","level":"info","event":" 3   Qty           1500 non-null   int64","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.622402Z","level":"info","event":" 4   PricePerUnit  1500 non-null   float64","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.622781Z","level":"info","event":" 5   PurchaseDate  1500 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.623133Z","level":"info","event":" 6   Month         1500 non-null   int32","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.623429Z","level":"info","event":" 7   Year          1500 non-null   int32","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.623858Z","level":"info","event":" 8   YearMonth     1500 non-null   object","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.624177Z","level":"info","event":" 9   TotalSales    1500 non-null   float64","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.624450Z","level":"info","event":"dtypes: float64(2), int32(2), int64(1), object(5)","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.624701Z","level":"info","event":"memory usage: 105.6+ KB","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.624937Z","level":"info","event":"None","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.645806Z","level":"error","event":"Task failed with exception","logger":"task","filename":"task_runner.py","lineno":1347,"error_detail":[{"exc_type":"InvalidDatetimeFormat","exc_value":"invalid input syntax for type date: \"11\"\nCONTEXT:  COPY customer_purchases, line 1, column month: \"11\"\n","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1263,"name":"run"},{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1678,"name":"_execute_task"},{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/sdk/bases/operator.py","lineno":443,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/providers/standard/operators/python.py","lineno":227,"name":"execute"},{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/providers/standard/operators/python.py","lineno":250,"name":"execute_callable"},{"filename":"/home/airflow/.local/lib/python3.13/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":97,"name":"run"},{"filename":"/opt/airflow/dags/dag.py","lineno":124,"name":"load_data"},{"filename":"/opt/airflow/dags/dag.py","lineno":83,"name":"copy_from_df"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-04-09T13:58:05.648024Z","level":"info","event":"Task instance in failure state","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.648500Z","level":"info","event":"Task start","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.651680Z","level":"info","event":"Task:<Task(PythonOperator): load_data>","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.652078Z","level":"info","event":"Failure caused by invalid input syntax for type date: \"11\"","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.652370Z","level":"info","event":"CONTEXT:  COPY customer_purchases, line 1, column month: \"11\"","logger":"task.stdout"}
+{"timestamp":"2026-04-09T13:58:05.652662Z","level":"info","event":"","logger":"task.stdout"}
