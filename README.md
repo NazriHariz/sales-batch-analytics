@@ -1,11 +1,24 @@
-RUN MANUAL
-#PLEASE MAKESURE YOU HAVE DOCKER INSTALL IN YOUR MACHINE
+# Run Manual
 
-STEP 1:
-CREATE VIRTUAL ENVIROMENT IN PYTHON AND ACTIVATE
+## Prerequisites
+
+- **Docker** installed on your machine
+- **Python 3** installed on your machine
+
+## Setup Instructions
+
+Create a virtual environment:
+
+```bash
 python3 -m venv .venv
-source .venv/bin/activate
+```
 
-STEP2:
-RUN DOCKER
+Activate virtual environment:
+```bash
+source .venv/bin/activate
+```
+
+Start Docker Container:
+```bash
 docker compose up
+```
