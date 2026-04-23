@@ -1,1 +1,11 @@
-Analytics Project with ETL 
+RUN MANUAL
+#PLEASE MAKESURE YOU HAVE DOCKER INSTALL IN YOUR MACHINE
+
+STEP 1:
+CREATE VIRTUAL ENVIROMENT IN PYTHON AND ACTIVATE
+python3 -m venv .venv
+source .venv/bin/activate
+
+STEP2:
+RUN DOCKER
+docker compose up
